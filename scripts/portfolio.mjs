@@ -62,16 +62,12 @@ if (activities) {
     if (!/^[\w-]+\.(png|jpe?g|webp)$/i.test(src) || !existsSync(join(root,slug,src))) throw Error('Missing activity image');
     return `<article><img src="${src}" alt="${escape(description)}"><div><strong>${escape(label)}</strong><h3>${escape(heading)}</h3><p>${escape(body)}</p></div></article>`;
   });
-  const photos = [['Overview', 'cover.'+extension,alt], ...activities.map(([label,,,src,description])=>[label,src,description])];
-  const picks = photos.map(([label,src,desc],i)=>`<button type="button" aria-label="${escape(label)}" aria-pressed="${i===0}" data-label="${escape(label)}"><img src="${src}" alt="${escape(desc)}"></button>`).join('');
   save(page,`${header}<main class="wrap portfolio case">
 <a href="../#${consultant?'experience':'top'}">← Portfolio</a>
 <section class="opening"><div><strong>${consultant?'Consultant experience':'Membumi project'}</strong>
 <h1>${escape(title).replace(': ','<br>')}</h1><p>${escape(meta)}</p>
 <a href="#stories">Explore the activities ↓</a></div>
-<div class="album"><img src="cover.${extension}" alt="${escape(alt)}">
-<div class="controls"><button aria-label="Previous photo">←</button><span aria-live="polite">1 / ${photos.length} · Overview</span><button aria-label="Next photo">→</button></div>
-<div class="picks">${picks}</div></div></section>
+<img class="overview" src="cover.${extension}" alt="${escape(alt)}"></section>
 <div class="context"><p>${escape(project.intro)}</p><div><h2>${consultant?'The consultant’s role':'Our role'}</h2><p>${escape(project.role)}</p></div></div>
 <section id="stories"><h2>${escape(project.activityTitle || 'Program activities')}</h2>
 <div class="activities">${cards.join("")}</div></section>

@@ -37,15 +37,8 @@
 .opening h1{font-size:clamp(32px,3.55vw,53px);text-wrap:balance}
 .opening strong{color:#ffbe90}
 .opening a{display:inline-block;background:var(--cream);color:var(--forest);border-radius:40px;padding:13px 21px;font-weight:bold;margin-top:24px}
-.album{width:100%;max-width:420px;justify-self:center;touch-action:pan-y pinch-zoom}
-.album>img{display:block;width:100%;max-width:none;aspect-ratio:1.85;object-fit:contain;border-radius:18px;background:#142f20}
-.controls,.picks{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.controls{margin:9px 0;font-weight:600}
-.controls button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff70;font-size:23px}
-.picks button{border-radius:10px;overflow:hidden;flex:1;opacity:.68;border:3px solid transparent}
-.picks img{display:block;aspect-ratio:1.7;object-fit:cover}
-.picks button[aria-pressed=true],.picks button:hover{opacity:1;border-color:#ffbf8a}
-.controls button:hover,.opening a:hover{color:var(--forest);background:#ffbf8a}
+.opening .overview{display:block;max-width:420px;height:auto;border-radius:18px}
+.opening a:hover{color:var(--forest);background:#ffbf8a}
 .context{padding:0;border:0;margin:28px 0 42px}
 .context>div{padding:26px;background:var(--cream-2);border-radius:20px}
 .context>p{border-left:4px solid var(--terracotta);padding-left:22px}
@@ -62,5 +55,5 @@
 .activities button[aria-expanded=true]:after{content:'−'}
 .activities button:hover{color:var(--terracotta-2)}
 @media(max-width:900px){.opening{grid-template-columns:1fr}.case{padding-top:108px}.opening h1{font-size:clamp(28px,6vw,41px)}}
-@media(max-width:660px){.activities article{display:block}.activities div{padding:16px}.opening{border-radius:20px}.opening a{font-size:14px;padding:12px}.controls{font-size:14px}.activities h3{font-size:20px}}
+@media(max-width:660px){.activities article{display:block}.activities div{padding:16px}.opening{border-radius:20px}.opening a{font-size:14px;padding:12px}.activities h3{font-size:20px}}
 @media print{.activities p[hidden]{display:block}}
