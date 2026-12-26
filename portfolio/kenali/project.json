@@ -1,0 +1,35 @@
+{
+  "slug": "kenali",
+  "title": "KENALI: Building Sustainable Livelihoods for Coastal Families",
+  "meta": "Keluarga Nelayan Lestari · Badung, Bali · 2024–2025",
+  "cover": "cover.png",
+  "alt": "Three people discussing the program around a meeting table",
+  "type": "consultant",
+  "intro": "In Badung, a day’s fishing began with a fuel-powered boat. The KENALI program connected work at sea with food preparation at home and environmental learning for children.",
+  "role": "Divers Clean Action, PT Pertamina International Shipping, and Azura collaborated on KENALI. Nisa Aulia Muftihani (Hani), now a co-founder of Membumi, served as a sustainability consultant from planning through implementation and evaluation. Her work included sustainability reporting and Social Return on Investment (SROI) analysis.",
+  "activities": [
+    [
+      "At sea",
+      "Electric boat conversion",
+      "Fishers worked with Azura to convert fuel-powered boats to electric propulsion. The aim was to reduce reliance on fuel and fishers’ exposure to exhaust during the working day.",
+      "sea.png",
+      "Program participants gathered around a boat"
+    ],
+    [
+      "At home",
+      "Blue food processing",
+      "Women in fishing households learned to process locally caught seafood. The training explored how a family’s catch could provide nutritious meals for children and products to sell for additional income.",
+      "home.png",
+      "A visit with a family at a local shop"
+    ],
+    [
+      "At school",
+      "Protecting the Future",
+      "Children from fishing families explored what happens to waste and how it reaches the sea. The sessions connected a familiar place, where their parents worked, with the question of how to care for it.",
+      "school.png",
+      "Schoolchildren taking part in a classroom activity"
+    ]
+  ],
+  "reflection": "For Membumi, the KENALI Program shows that change can begin with simple steps, from the way fishers go to sea to the skills families share at home and the care children take to protect their environment. We believe that every step matters. Together, let’s turn small steps into the beginning of greater, lasting change.",
+  "activityTitle": "One coast, three perspectives"
+}
