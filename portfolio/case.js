@@ -1,5 +1,5 @@
 (() => {
-  const cards=[...document.querySelectorAll('.activities article')];
+  const cards=[...document.querySelectorAll('.activities:not(.always-open) article')];
   cards.forEach((card,i)=>{
     const h=card.querySelector('h3'), p=card.querySelector('p');
     const b=document.createElement('button');

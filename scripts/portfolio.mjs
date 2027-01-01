@@ -73,7 +73,7 @@ if (activities) {
 <img class="overview${coverFocus}${coverRatio}" src="cover.${extension}" alt="${escape(alt)}"></section>
 <div class="context"><p>${escape(project.intro)}</p><div><h2>${consultant?'The consultant’s role':'Our role'}</h2><p>${escape(project.role)}</p></div></div>
 <section id="stories"><h2>${escape(project.activityTitle || 'Program activities')}</h2>
-<div class="activities">${cards.join("")}</div></section>
+<div class="activities${project.activityMode === 'always-open' ? ' always-open' : ''}">${cards.join("")}</div></section>
 <script defer src="../case.js"></script>
 <section class="closing" aria-labelledby="closing-title"><div class="brand-plaque"><img src="../../assets/logo-full-white.png" alt="Membumi — Memayu Bumi Lestari"></div><div><h2 id="closing-title">Where Change Begins</h2><p>${escape(project.reflection)}</p>
 <a class="portfolio-button" href="../../#contact">Start a conversation <span aria-hidden="true">→</span></a></div></section>
