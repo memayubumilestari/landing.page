@@ -20,10 +20,16 @@
 .activities article {display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1fr);align-items:center;min-width:0;isolation:isolate;background:var(--cream);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
 .activities article.active {border-color:#7a9e7e;box-shadow:0 16px 42px -32px #1c3d2eaa}
 .activities img {width:100%;height:100%;min-height:180px;aspect-ratio:16/10;object-fit:cover;cursor:pointer}
-/* Small archival photos: preserve their entire frame and avoid raster upscaling. */
+/* Small archival photos: preserve their entire frame and keep enlargement restrained. */
 .activities.always-open article {padding:clamp(16px,3vw,30px);gap:clamp(14px,3vw,28px);grid-template-columns:minmax(0,.75fr) minmax(0,1fr);box-shadow:0 16px 42px -32px #1c3d2eaa}
 .activities.always-open img {cursor:default;width:auto;max-width:100%;height:auto;min-height:0;aspect-ratio:auto;object-fit:contain;justify-self:center;align-self:center;border-radius:9px}
 .activities.always-open article div {padding:0}
+@media(min-width:900px){
+ .activities.always-open article{grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);padding:clamp(18px,2.2vw,28px);gap:clamp(18px,2.3vw,32px)}
+ .activities.always-open img{width:100%;max-width:510px;height:100%;align-self:stretch;object-fit:cover;object-position:center}
+ .activities.always-open h3{font-size:clamp(23px,2.15vw,31px);margin:6px 0}
+ .activities.always-open p{font-size:16px;line-height:1.52;margin-top:8px}
+}
 @media(max-width:560px){.activities.always-open article{grid-template-columns:minmax(0,1fr);gap:18px}}
 .activities div {padding:clamp(20px,3vw,32px)}
 .activities h3 {font-size:clamp(23px,2.6vw,33px);margin:7px 0 9px;line-height:1.15}
@@ -58,6 +64,7 @@
 .opening .overview.focus-center{object-position:center}
 .opening .overview.focus-right{object-position:right center}
 .opening .overview.crop-square{aspect-ratio:1 / 1}
+.opening .overview.crop-portrait{aspect-ratio:4 / 5;object-position:center center}
 
 /* Scroll-led editorial motion. Native scrolling remains in control. */
 .case.motion-ready .motion-item {

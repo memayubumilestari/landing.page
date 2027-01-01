@@ -53,7 +53,7 @@ const page = join(root,slug,'index.html');
 if (activities) {
   if (!['consultant','project'].includes(type) || !activities.length) throw Error('Check attribution and activities');
   const coverFocus = ['left','center','right'].includes(project.coverFocus) ? ' focus-'+project.coverFocus : '';
-  const coverRatio = project.coverRatio === 'square' ? ' crop-square' : '';
+  const coverRatio = ['square','portrait'].includes(project.coverRatio) ? ' crop-'+project.coverRatio : '';
   const header = html.split('<main')[0].replaceAll('../','../../')
     .replaceAll('href="#top"','href="../"')
     .replace(/<title>.*?<\/title>/,'<title>'+escape(title)+' | Membumi</title>')
