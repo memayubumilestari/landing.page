@@ -47,3 +47,9 @@
  .case .context>p{font-size:24px}
 }
 @media print{.activities p[hidden]{display:block}}
+
+/* Per-project crop controls preserve original image and allow portrait focal points. */
+.opening .overview.focus-left{object-position:left center}
+.opening .overview.focus-center{object-position:center}
+.opening .overview.focus-right{object-position:right center}
+.opening .overview.crop-square{aspect-ratio:1 / 1}

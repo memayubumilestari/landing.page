@@ -52,6 +52,8 @@ function save(target, data) {
 const page = join(root,slug,'index.html');
 if (activities) {
   if (!['consultant','project'].includes(type) || !activities.length) throw Error('Check attribution and activities');
+  const coverFocus = ['left','center','right'].includes(project.coverFocus) ? ' focus-'+project.coverFocus : '';
+  const coverRatio = project.coverRatio === 'square' ? ' crop-square' : '';
   const header = html.split('<main')[0].replaceAll('../','../../')
     .replaceAll('href="#top"','href="../"')
     .replace(/<title>.*?<\/title>/,'<title>'+escape(title)+' | Membumi</title>')
@@ -68,7 +70,7 @@ if (activities) {
 <section class="opening"><div><strong>${consultant?'Consultant experience':'Membumi project'}</strong>
 <h1>${escape(title).replace(': ','<br>')}</h1><p>${escape(meta)}</p>
 <a href="#stories">Explore the activities ↓</a></div>
-<img class="overview" src="cover.${extension}" alt="${escape(alt)}"></section>
+<img class="overview${coverFocus}${coverRatio}" src="cover.${extension}" alt="${escape(alt)}"></section>
 <div class="context"><p>${escape(project.intro)}</p><div><h2>${consultant?'The consultant’s role':'Our role'}</h2><p>${escape(project.role)}</p></div></div>
 <section id="stories"><h2>${escape(project.activityTitle || 'Program activities')}</h2>
 <div class="activities">${cards.join("")}</div></section>
