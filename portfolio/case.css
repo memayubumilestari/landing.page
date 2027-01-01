@@ -53,3 +53,24 @@
 .opening .overview.focus-center{object-position:center}
 .opening .overview.focus-right{object-position:right center}
 .opening .overview.crop-square{aspect-ratio:1 / 1}
+
+/* Scroll-led editorial motion. Native scrolling remains in control. */
+.case.motion-ready .motion-item {
+  --motion-x:0px;--motion-y:36px;--motion-delay:0ms;
+  opacity:0;transform:translate3d(var(--motion-x),var(--motion-y),0);
+  transition:opacity .72s cubic-bezier(.22,.61,.36,1) var(--motion-delay),
+             transform .92s cubic-bezier(.16,1,.3,1) var(--motion-delay);
+}
+.case.motion-ready .motion-item[data-motion="from-left"]{--motion-x:-30px;--motion-y:14px}
+.case.motion-ready .motion-item[data-motion="from-right"]{--motion-x:30px;--motion-y:14px}
+.case.motion-ready .motion-item.motion-in,
+.case.motion-ready .motion-item:focus-within {opacity:1;transform:translate3d(0,0,0)}
+.case.motion-ready .opening .overview {translate:0 var(--hero-glide,0px);will-change:translate}
+@media(max-width:660px){
+ .case.motion-ready .motion-item[data-motion]{--motion-x:0px;--motion-y:24px}
+ .case.motion-ready .opening .overview{translate:none;will-change:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ .case.motion-ready .motion-item{opacity:1!important;transform:none!important;transition:none!important}
+ .case.motion-ready .opening .overview{translate:none!important;will-change:auto}
+}
