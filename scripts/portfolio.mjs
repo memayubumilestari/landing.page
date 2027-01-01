@@ -56,7 +56,8 @@ if (activities) {
     .replaceAll('href="#top"','href="../"')
     .replace(/<title>.*?<\/title>/,'<title>'+escape(title)+' | Membumi</title>')
     .replace(/<meta name="description".*?>/,'<meta name="description" content="'+escape(project.intro)+'">')
-    .replace('</style>','<\/style><link rel="stylesheet" href="../case.css">');
+    .replace('href="./portfolio.css"','href="../portfolio.css"')
+    .replace('</head>','<link rel="stylesheet" href="../case.css">\n</head>');
   const footer = html.slice(html.indexOf('</main>')).replaceAll('../','../../');
   const cards = activities.map(([label,heading,body,src,description])=>{
     if (!/^[\w-]+\.(png|jpe?g|webp)$/i.test(src) || !existsSync(join(root,slug,src))) throw Error('Missing activity image');
@@ -72,8 +73,8 @@ if (activities) {
 <section id="stories"><h2>${escape(project.activityTitle || 'Program activities')}</h2>
 <div class="activities">${cards.join("")}</div></section>
 <script defer src="../case.js"></script>
-<section class="closing"><h2>Where Change Begins</h2><p>${escape(project.reflection)}</p>
-<a class="btn btn-terra" href="../../#contact">Start a conversation →</a></section>
+<section class="closing" aria-labelledby="closing-title"><div class="brand-plaque"><img src="../../assets/logo-full-white.png" alt="Membumi — Memayu Bumi Lestari"></div><div><h2 id="closing-title">Where Change Begins</h2><p>${escape(project.reflection)}</p>
+<a class="portfolio-button" href="../../#contact">Start a conversation <span aria-hidden="true">→</span></a></div></section>
 ${footer}`);
 } else if (!existsSync(page)) throw Error('Missing project detail page');
 

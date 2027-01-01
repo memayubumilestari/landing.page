@@ -10,37 +10,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../../css/styles.css">
-<style>
-.nav {background:var(--offwhite)}
-.nav-links [aria-current] {color:var(--terracotta-2)}
-.portfolio {padding-top:clamp(170px,16vw,220px);padding-bottom:80px}
-.intro,.story {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
-.intro h1 {font-size:clamp(44px,5vw,72px);margin-bottom:24px}
-.intro img,.story img {width:100%;border-radius:24px 24px 90px 24px}
-.intro img {aspect-ratio:5/4;object-fit:cover;object-position:50% 46%}
-@media(max-width:1000px) and (min-width:821px){
-  .intro img {aspect-ratio:1}
-}
-@media(max-width:520px){
-  .intro h1 {font-size:clamp(32px,9vw,44px)}
-}
-.intro p {max-width:48ch}
-.portfolio h2 {font-size:clamp(28px,3vw,42px);margin:60px 0 24px}
-.story {padding:24px 0;border-bottom:1px solid var(--line)}
-.story h3 {font-size:clamp(24px,3vw,36px);margin:12px 0 24px}
-.story a,.intro a {color:var(--terracotta-2);font-weight:700;text-decoration:underline;text-underline-offset:5px}
-.intro a {display:inline-block;margin-top:20px}
-@media(max-width:820px){
-  .portfolio {padding-top:120px}
-  .intro,.story {grid-template-columns:1fr;gap:28px}
-  .portfolio .exp {flex-wrap:wrap}
-}
-.story{margin-bottom:32px}
-.story img{max-width:366px;justify-self:center;border-radius:0}
-.story p{font-size:15px}
-</style><link rel="stylesheet" href="../case.css">
+<link rel="stylesheet" href="../portfolio.css">
+<link rel="stylesheet" href="../case.css">
 </head>
-<body id="top">
+<body id="top" class="portfolio-page">
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="../../#top" class="logo" aria-label="Membumi — Memayu Bumi Lestari">
@@ -82,8 +55,8 @@
 <section id="stories"><h2>One coast, three perspectives</h2>
 <div class="activities"><article><img src="sea.png" alt="Program participants gathered around a boat"><div><strong>At sea</strong><h3>Electric boat conversion</h3><p>Fishers worked with Azura to convert fuel-powered boats to electric propulsion. The aim was to reduce reliance on fuel and fishers’ exposure to exhaust during the working day.</p></div></article><article><img src="home.png" alt="A visit with a family at a local shop"><div><strong>At home</strong><h3>Blue food processing</h3><p>Women in fishing households learned to process locally caught seafood. The training explored how a family’s catch could provide nutritious meals for children and products to sell for additional income.</p></div></article><article><img src="school.png" alt="Schoolchildren taking part in a classroom activity"><div><strong>At school</strong><h3>Protecting the Future</h3><p>Children from fishing families explored what happens to waste and how it reaches the sea. The sessions connected a familiar place, where their parents worked, with the question of how to care for it.</p></div></article></div></section>
 <script defer src="../case.js"></script>
-<section class="closing"><h2>Where Change Begins</h2><p>For Membumi, the KENALI Program shows that change can begin with simple steps, from the way fishers go to sea to the skills families share at home and the care children take to protect their environment. We believe that every step matters. Together, let’s turn small steps into the beginning of greater, lasting change.</p>
-<a class="btn btn-terra" href="../../#contact">Start a conversation →</a></section>
+<section class="closing" aria-labelledby="closing-title"><div class="brand-plaque"><img src="../../assets/logo-full-white.png" alt="Membumi — Memayu Bumi Lestari"></div><div><h2 id="closing-title">Where Change Begins</h2><p>For Membumi, the KENALI Program shows that change can begin with simple steps, from the way fishers go to sea to the skills families share at home and the care children take to protect their environment. We believe that every step matters. Together, let’s turn small steps into the beginning of greater, lasting change.</p>
+<a class="portfolio-button" href="../../#contact">Start a conversation <span aria-hidden="true">→</span></a></div></section>
 </main>
 <footer>
   <div class="wrap">

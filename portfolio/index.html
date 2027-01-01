@@ -10,37 +10,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../css/styles.css">
-<style>
-.nav {background:var(--offwhite)}
-.nav-links [aria-current] {color:var(--terracotta-2)}
-.portfolio {padding-top:clamp(170px,16vw,220px);padding-bottom:80px}
-.intro,.story {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
-.intro h1 {font-size:clamp(44px,5vw,72px);margin-bottom:24px}
-.intro img,.story img {width:100%;border-radius:24px 24px 90px 24px}
-.intro img {aspect-ratio:5/4;object-fit:cover;object-position:50% 46%}
-@media(max-width:1000px) and (min-width:821px){
-  .intro img {aspect-ratio:1}
-}
-@media(max-width:520px){
-  .intro h1 {font-size:clamp(32px,9vw,44px)}
-}
-.intro p {max-width:48ch}
-.portfolio h2 {font-size:clamp(28px,3vw,42px);margin:60px 0 24px}
-.story {padding:24px 0;border-bottom:1px solid var(--line)}
-.story h3 {font-size:clamp(24px,3vw,36px);margin:12px 0 24px}
-.story a,.intro a {color:var(--terracotta-2);font-weight:700;text-decoration:underline;text-underline-offset:5px}
-.intro a {display:inline-block;margin-top:20px}
-@media(max-width:820px){
-  .portfolio {padding-top:120px}
-  .intro,.story {grid-template-columns:1fr;gap:28px}
-  .portfolio .exp {flex-wrap:wrap}
-}
-.story{margin-bottom:32px}
-.story img{max-width:366px;justify-self:center;border-radius:0}
-.story p{font-size:15px}
-</style>
+<link rel="stylesheet" href="./portfolio.css">
 </head>
-<body id="top">
+<body id="top" class="portfolio-page">
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
     <a href="../#top" class="logo" aria-label="Membumi — Memayu Bumi Lestari">
@@ -73,20 +45,20 @@
 
 
 <main class="wrap portfolio">
-  <div class="intro">
+  <section class="intro" aria-labelledby="portfolio-title">
     <div>
       <span class="eyebrow">Portfolio</span>
-      <h1>Our experience <span class="serif-accent">in action</span></h1>
+      <h1 id="portfolio-title">Our experience <span class="serif-accent">in action</span></h1>
       <p>How do communities experience change? Our work starts with that question, from mapping local needs to measuring the social value of a programme.</p>
-      <a href="#experience">Explore consultant experience ↓</a>
+      <a class="portfolio-button" href="#experience">Explore consultant experience <span aria-hidden="true">↓</span></a>
     </div>
-    <img src="../assets/portfolio-cover.jpg" alt="Three people giving a thumbs-up in front of a local shop">
-  </div>
+    <figure class="intro-image"><img src="../assets/portfolio-cover.jpg" alt="Three people giving a thumbs-up in front of a local shop"></figure>
+  </section>
   <!-- CASES:START -->
   <!-- CASES:END -->
-  <section id="experience" style="scroll-margin-top:150px">
+  <section id="experience" class="experience-section">
     <h2>Consultant experience</h2>
-    <p style="margin-bottom:24px">Selected assignments from the professional experience of <a href="../#team" style="text-decoration:underline">Nisa Aulia Muftihani</a>, co-founder of Membumi.</p>
+    <p class="experience-intro">Selected assignments from the professional experience of <a href="../#team" style="text-decoration:underline">Nisa Aulia Muftihani</a>, co-founder of Membumi.</p>
     <!-- CONSULTANTS:START -->
     <article class="story" data-project="kenali">
       <img loading="lazy" src="./kenali/cover.png" alt="Three people discussing the program around a meeting table">
@@ -140,6 +112,14 @@
           <ul><li>Sustainability Report (2 Periods)</li></ul>
         </div>
       </div>
+    </div>
+  </section>
+  <section class="portfolio-invitation" aria-labelledby="portfolio-invitation-title">
+    <div class="brand-plaque"><img src="../assets/logo-full-white.png" alt="Membumi — Memayu Bumi Lestari"></div>
+    <div><span class="cta-kicker">Let's start with your community</span>
+      <h2 id="portfolio-invitation-title">What change do you want to understand?</h2>
+      <p>Tell us about the programme and the people it serves. Let's explore the next steps together.</p>
+      <a class="portfolio-button" href="../#contact">Start a conversation <span aria-hidden="true">→</span></a>
     </div>
   </section>
 </main>

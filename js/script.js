@@ -9,8 +9,8 @@ const menu = document.getElementById('mobileMenu');
 const burger = document.getElementById('burger');
 const mmClose = document.getElementById('mmClose');
 
-const openMenu = () => { menu.classList.add('open'); document.body.style.overflow = 'hidden'; };
-const closeMenu = () => { menu.classList.remove('open'); document.body.style.overflow = ''; };
+const openMenu = () => { menu.classList.add('open'); if (burger.hasAttribute('aria-expanded')) burger.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; };
+const closeMenu = () => { menu.classList.remove('open'); if (burger.hasAttribute('aria-expanded')) burger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
 
 burger.addEventListener('click', openMenu);
 mmClose.addEventListener('click', closeMenu);
